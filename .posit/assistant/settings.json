@@ -1,0 +1,15 @@
+{
+  "permission": {
+    "bash": {
+      "git init *": "allow",
+      "git config user.name *": "allow",
+      "git config user.email *": "allow",
+      "git add *": "allow",
+      "git commit *": "allow"
+    },
+    "edit": {
+      "*/.gitignore": "allow",
+      "*/LICENSE": "allow"
+    }
+  }
+}
