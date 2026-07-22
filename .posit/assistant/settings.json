@@ -9,7 +9,12 @@
     },
     "edit": {
       "*/.gitignore": "allow",
-      "*/LICENSE": "allow"
+      "*/LICENSE": "allow",
+      "*.R": "allow",
+      "*": "allow"
+    },
+    "executeCode": {
+      "*": "allow"
     }
   }
 }
